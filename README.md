@@ -27,12 +27,10 @@ Good starting points:
 
 - [`aporix.github.io`](https://github.com/aporix/aporix.github.io): public writing site and durable technical notes.
 - [`aporix`](https://github.com/aporix/aporix): this profile README.
-- `dagora`: long-term private project.
-- `legacy-archive`: private cold archive for old notes and experiments.
 
 ## Operating Principles
 
-- Keep public repositories readable without private context.
+- Keep public repositories readable without hidden context.
 - Turn useful experiments into notes before they become stale.
 - Prefer durable Markdown writeups over scattered project fragments.
-- Keep old material archived privately instead of carrying it as public noise.
+- Keep the public surface focused on maintained writing and readable projects.
