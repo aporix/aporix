@@ -22,26 +22,15 @@ My public work is intentionally small: fewer repositories, clearer writing, and 
 - Network protocols: QUIC, Kafka, RPC, transport behavior, and protocol reading notes.
 - Agent infrastructure: local automation, coding-agent workflows, tool orchestration, and developer handoff.
 
-## Public Writing / 公开写作
+## Aporix
 
-My long-term engineering notebook lives at [aporix.github.io](https://aporix.github.io/).
+[中文首页](https://aporix.github.io/zh-cn/) · [关于与合作](https://aporix.github.io/zh-cn/about/)
 
-中文入口：[aporix.github.io/zh-cn](https://aporix.github.io/zh-cn/)
-
-Good starting points:
-
-- [Start Here](https://aporix.github.io/)
-- [中文首页](https://aporix.github.io/zh-cn/)
-- [Recent Posts](https://aporix.github.io/posts/)
-- [中文文章](https://aporix.github.io/zh-cn/posts/)
-- [Systems](https://aporix.github.io/systems/)
-- [Protocols](https://aporix.github.io/protocols/)
-- [Agent Infrastructure](https://aporix.github.io/agents/)
-- [Archive](https://aporix.github.io/archive/)
+[Home](https://aporix.github.io/) · [About and collaboration](https://aporix.github.io/about/)
 
 ## Repository Map
 
-- [`aporix.github.io`](https://github.com/aporix/aporix.github.io): public writing site and durable technical notes.
+- [`aporix.github.io`](https://github.com/aporix/aporix.github.io): personal site in Chinese and English.
 - [`aporix`](https://github.com/aporix/aporix): this profile README.
 
 ## Operating Principles
